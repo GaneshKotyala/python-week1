@@ -1,0 +1,29 @@
+import sys
+from pathlib import Path
+
+folder = Path(sys.argv[1])
+l = list(folder.iterdir())
+categories = {
+    "images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp", ".svg"],
+    "documents": [".pdf", ".doc", ".docx", ".txt", ".md", ".rtf", ".odt"],
+    "spreadsheets": [".xls", ".xlsx", ".csv"],
+    "presentations": [".ppt", ".pptx"],
+    "audio": [".mp3", ".wav", ".flac", ".aac"],
+    "videos": [".mp4", ".mkv", ".mov", ".avi"],
+    "archives": [".zip", ".rar", ".7z", ".tar", ".gz"],
+    "code": [".py", ".js", ".html", ".css", ".json"],
+}
+
+types = {}
+for folder_name, extensions in categories.items():
+    for ext in extensions:
+        types[ext] = folder_name
+        
+for i in l :
+    if i.is_file():
+
+        x = types.get(Path(i).suffix.lower(),"other")
+        dest = folder/x
+        dest.mkdir(exist_ok=True)
+        print(i, "->", dest)
+        i.rename(dest/i.name)
