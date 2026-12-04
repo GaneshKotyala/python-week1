@@ -3,7 +3,7 @@ from pathlib import Path
 
 if len(sys.argv) != 2 :
     sys.exit("Usage: python file_organizer.py <folder>")
-folder = Path(sys.argv[1])
+folder = Path(sys.argv[1].strip().strip('"').lstrip("\u202a"))
 if not folder.is_dir() :
     sys.exit("Folder not found")
 l = list(folder.iterdir())
@@ -22,7 +22,7 @@ types = {}
 for folder_name, extensions in categories.items():
     for ext in extensions:
         types[ext] = folder_name
-        
+count = 0  
 for i in l :
     if i.is_file():
 
@@ -31,3 +31,5 @@ for i in l :
         dest.mkdir(exist_ok=True)
         print(i, "->", dest)
         i.rename(dest/i.name)
+        count += 1
+print(f"Moved {count} files")
