@@ -1,6 +1,8 @@
 import sys
 from pathlib import Path
 
+if len(sys.argv) != 2 :
+    sys.exit("Usage: python file_organizer.py <folder>")
 folder = Path(sys.argv[1])
 l = list(folder.iterdir())
 categories = {
