@@ -29,7 +29,10 @@ for i in l :
         x = types.get(Path(i).suffix.lower(),"other")
         dest = folder/x
         dest.mkdir(exist_ok=True)
-        print(i, "->", dest)
-        i.rename(dest/i.name)
-        count += 1
+        if (dest / i.name).exists():
+            print(f"{i.name} skipped because a file eith this name already exists in {dest}")
+        else :
+            print(i, "->", dest)
+            i.rename(dest/i.name)
+            count += 1
 print(f"Moved {count} files")
