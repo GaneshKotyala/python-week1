@@ -4,6 +4,8 @@ from pathlib import Path
 if len(sys.argv) != 2 :
     sys.exit("Usage: python file_organizer.py <folder>")
 folder = Path(sys.argv[1])
+if not folder.is_dir() :
+    sys.exit("Folder not found")
 l = list(folder.iterdir())
 categories = {
     "images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".webp", ".svg"],
