@@ -1,6 +1,6 @@
 # Day 7 Notes - Saturday 5 Dec 2026
 
-End of Week 1. Quiet but productive day: finished Problem Set 5 (the short version), built the whole CLI expense tracker, wrote two READMEs, tidied the repo, and did 5 LeetCode problems. Ended early because of nausea, which is the right call.
+End of Week 1. Quiet but productive day: finished Problem Set 5 (the short version), built the whole CLI expense tracker, wrote two READMEs, tidied the repo, and did 6 LeetCode problems. Ended early because of nausea, which is the right call.
 
 ## What I did
 
@@ -11,7 +11,7 @@ End of Week 1. Quiet but productive day: finished Problem Set 5 (the short versi
 | Expense tracker | `add`, `list`, `clear` all working, saved in `expenses.csv` |
 | READMEs | Expense tracker and file organizer, each in its own folder |
 | Repo tidy | Renamed folders to lowercase / snake_case |
-| LeetCode | #704 redo, #66, #13, #58, #347 |
+| LeetCode | #704 redo, #66, #13, #58, #347, #122 |
 
 ## New things I learned
 
@@ -31,6 +31,7 @@ End of Week 1. Quiet but productive day: finished Problem Set 5 (the short versi
 | 13 | Roman to Integer | Right to left; subtract when smaller than the next symbol |
 | 58 | Length of Last Word | `s.split()[-1]` splits on any whitespace and ignores the ends |
 | 347 | Top K Frequent (medium) | Count with a dict, sort keys by count, slice `[:k]` |
+| 122 | Best Time to Buy and Sell Stock II | Do not simulate buy and sell. Sum every positive rise between neighbouring days, one pass |
 
 Notes only on GitHub, not the solutions.
 
@@ -50,6 +51,10 @@ Notes only on GitHub, not the solutions.
 ## Pattern I keep repeating
 
 I get the idea right but forget the edge: empty stack, empty file, missing file, short argument list. Before I paste code, I should run **empty, one item, wrong type, missing argument**.
+
+## Overthinking note (#122)
+
+I modelled it like a person: buy, hold, sell, with `bought` and `B_price` to remember state. It crashed on the last day and gave 2 instead of 4 on `[1,2,3,4,5]`. The real answer was one loop: add each day-to-day rise. Signal to stop and simplify: three variables just to remember things. Ask first: "what is the smallest thing I can compute from neighbouring items?"
 
 ## Remarks
 

@@ -15,7 +15,6 @@ def plusOne(nums, l) :
     else :
         nums.insert(0,1)
         return nums
-"""
 
 def main():
      print(romanToInt("MCMXCIV"))
@@ -33,3 +32,14 @@ def romanToInt( s):
 
 
 main()
+"""
+
+# problem 122
+prices = [1,2,3,4,5]
+profit = 0
+for i in range(1, len(prices)) :
+    if prices[i] > prices[i-1] :
+        profit += (prices[i] - prices[i-1]) 
+        print
+
+print(profit)

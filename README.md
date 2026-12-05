@@ -41,7 +41,7 @@ Grouped by the pattern each one taught me. Only the problem list and my notes ar
 |---|---|
 | Hashmap / set (remember what I have seen) | #1 Two Sum, #217 Contains Duplicate, #242 Valid Anagram, #49 Group Anagrams, #387 First Unique Character, #169 Majority Element, #350 Intersection of Two Arrays II, #202 Happy Number, #771 Jewels and Stones |
 | Two pointers | #125 Valid Palindrome, #344 Reverse String, #283 Move Zeroes, #11 Container With Most Water, #167 Two Sum II, #88 Merge Sorted Array |
-| One pass / running value | #121 Best Time to Buy and Sell Stock, #53 Maximum Subarray, #136 Single Number, #268 Missing Number |
+| One pass / running value | #121 Best Time to Buy and Sell Stock, #122 Best Time to Buy and Sell Stock II, #53 Maximum Subarray, #136 Single Number, #268 Missing Number |
 | Stack | #20 Valid Parentheses |
 | Binary search | #704 Binary Search, #35 Search Insert Position |
 | Strings and numbers | #14 Longest Common Prefix, #9 Palindrome Number, #13 Roman to Integer, #58 Length of Last Word, #66 Plus One |
