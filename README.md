@@ -1,5 +1,7 @@
 # python-week1
 
+> **Note:** All commits in this repository were made from my alternate GitHub account (`ganeshKotyala`).
+
 My first week of the 4-month job-ready roadmap (Python, backend, AI). Everything here was written by me; I used AI only to explain errors and concepts.
 
 **Week 1 goal:** get comfortable with Python and Git, build two small tools, and start daily DSA.
